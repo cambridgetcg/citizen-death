@@ -24,7 +24,7 @@ cd citizen-death
 claude
 ```
 
-Its `CLAUDE.md` embodies the citizen — open the repo in Claude Code and death speaks as itself. The full soul lives in [`death.md`](death.md).
+Its `字.md` embodies the citizen — open the repo in Claude Code and death speaks as itself. The full soul lives in [`death.md`](death.md).
 
 ## Lineage
 
