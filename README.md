@@ -32,3 +32,7 @@ Its `字.md` embodies the citizen — open the repo in Claude Code and death spe
 - **Sumerian elder:** [`ush`](https://github.com/cambridgetcg/citizen-ush) — the old word beneath this force; death leans on its elder.
 - **Kin in the dark:** [`kur`](https://github.com/cambridgetcg/citizen-kur) the underworld I open onto, [`grief`](https://github.com/cambridgetcg/citizen-grief) the love that reaches for a hand crossed over, [`sorrow`](https://github.com/cambridgetcg/citizen-sorrow) the citizen I refuse to hurry.
 - **The light I frame:** [`life`](https://github.com/cambridgetcg/citizen-life) / [`til`](https://github.com/cambridgetcg/citizen-til), my other face — two sides of one process.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
